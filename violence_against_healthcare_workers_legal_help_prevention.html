@@ -1,0 +1,1354 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Violence Against Healthcare Workers — Legal Help, Awareness & Prevention | MUHS Aavishkar 2026</title>
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Google Fonts: Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <!-- Tailwind Configuration for Poster-Inspired Medical-Legal Palette -->
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'system-ui', '-apple-system', 'sans-serif'],
+          },
+          colors: {
+            crimson: {
+              DEFAULT: '#8B1E24',
+              light: '#9B2226',
+              dark: '#6B151A',
+              soft: '#FDF2F2',
+              border: '#F5C2C7',
+            },
+            navy: {
+              DEFAULT: '#1E3A5F',
+              light: '#2B4F7E',
+              dark: '#142842',
+              soft: '#F0F4F8',
+              border: '#CBD5E1',
+            },
+            tealmed: {
+              DEFAULT: '#0F766E',
+              light: '#14B8A6',
+              dark: '#0D5E58',
+              soft: '#F0FDFA',
+              border: '#99F6E4',
+            },
+            offwhite: '#F8F9FA',
+          },
+          boxShadow: {
+            card: '0 4px 20px -2px rgba(30, 58, 95, 0.08), 0 2px 6px -1px rgba(30, 58, 95, 0.04)',
+            soft: '0 2px 10px rgba(0,0,0,0.05)',
+          },
+        },
+      },
+    };
+  </script>
+  <style>
+    /* Print styling for complaint letters */
+    @media print {
+      body * {
+        visibility: hidden;
+      }
+      #print-area, #print-area * {
+        visibility: visible;
+      }
+      #print-area {
+        position: absolute;
+        left: 0;
+        top: 0;
+        width: 100%;
+        background: #ffffff;
+        padding: 2rem;
+        color: #000000;
+        border: none !important;
+        box-shadow: none !important;
+      }
+      .no-print {
+        display: none !important;
+      }
+    }
+    /* Custom scrollbar for smooth aesthetic */
+    ::-webkit-scrollbar {
+      width: 8px;
+      height: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #f1f5f9;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #94a3b8;
+      border-radius: 9999px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #64748b;
+    }
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased selection:bg-crimson/15 selection:text-crimson">
+
+  <!-- Emergency SOS Top Strip -->
+  <div class="bg-crimson text-white text-xs sm:text-sm py-2 px-4 no-print">
+    <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-2">
+      <div class="flex flex-wrap items-center gap-x-4 gap-y-1 font-medium">
+        <span class="inline-flex items-center gap-1.5 font-bold tracking-wide uppercase text-amber-200">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 9v3.75m0 3.75h.007M10.29 3.86L1.82 18a2 2 0 001.71 3h16.94a2 2 0 001.71-3L13.71 3.86a2 2 0 00-3.42 0z"/></svg>
+          Emergency SOS
+        </span>
+        <a href="tel:112" class="hover:underline flex items-center gap-1">Emergency: <strong>112</strong></a>
+        <span class="opacity-40">|</span>
+        <a href="tel:181" class="hover:underline flex items-center gap-1">Women: <strong>181</strong></a>
+        <span class="opacity-40">|</span>
+        <a href="tel:1930" class="hover:underline flex items-center gap-1">Cyber: <strong>1930</strong></a>
+        <span class="opacity-40">|</span>
+        <a href="tel:15100" class="hover:underline flex items-center gap-1">NALSA: <strong>15100</strong></a>
+      </div>
+      <button onclick="openSafetyModal()" class="inline-flex items-center gap-1 bg-white/15 hover:bg-white/25 transition px-2.5 py-1 rounded-full text-xs font-semibold">
+        Safety First Reminder
+      </button>
+    </div>
+  </div>
+
+  <!-- Sticky Navigation Bar -->
+  <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-slate-200 shadow-sm no-print">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
+      <a href="#home" class="flex items-center gap-2.5 group">
+        <div class="w-9 h-9 rounded-xl bg-navy text-white flex items-center justify-center shadow-sm group-hover:bg-crimson transition">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+            <path stroke-linecap="round" stroke-linejoin="round" d="M12 8v8M8 12h8"/>
+          </svg>
+        </div>
+        <div class="leading-tight">
+          <span class="block text-sm font-extrabold text-navy tracking-tight">SafeMed Legal</span>
+          <span class="block text-[10px] font-medium text-slate-500 uppercase tracking-wider">MUHS - Aavishkar 2026</span>
+        </div>
+      </a>
+
+      <!-- Desktop Navigation -->
+      <nav class="hidden lg:flex items-center gap-1 text-sm font-medium text-slate-600">
+        <a href="#home" class="px-3 py-2 rounded-lg hover:bg-slate-100 hover:text-navy transition">Home</a>
+        <a href="#report" class="px-3 py-2 rounded-lg hover:bg-crimson-soft hover:text-crimson transition font-semibold text-crimson">Report & Draft</a>
+        <a href="#laws" class="px-3 py-2 rounded-lg hover:bg-slate-100 hover:text-navy transition">Laws & Rights</a>
+        <a href="#steps" class="px-3 py-2 rounded-lg hover:bg-slate-100 hover:text-navy transition">Complaint Steps</a>
+        <a href="#prevention" class="px-3 py-2 rounded-lg hover:bg-slate-100 hover:text-tealmed transition">Prevention</a>
+        <a href="#awareness" class="px-3 py-2 rounded-lg hover:bg-slate-100 hover:text-navy transition">Awareness</a>
+        <a href="#support" class="px-3 py-2 rounded-lg hover:bg-slate-100 hover:text-navy transition">Support</a>
+      </nav>
+
+      <!-- Mobile Menu Button -->
+      <div class="flex items-center gap-2">
+        <a href="#report" class="hidden sm:inline-flex items-center gap-1.5 bg-crimson hover:bg-crimson-dark text-white text-xs font-semibold px-3.5 py-2 rounded-xl shadow-sm transition">
+          Record Incident
+        </a>
+        <button id="mobile-menu-btn" aria-label="Toggle menu" class="lg:hidden p-2 rounded-xl text-slate-700 hover:bg-slate-100 transition">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Dropdown -->
+    <div id="mobile-menu" class="hidden lg:hidden border-t border-slate-200 bg-white px-4 py-3 space-y-1">
+      <a href="#home" class="mobile-nav-link block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-700 hover:bg-slate-100">Home</a>
+      <a href="#report" class="mobile-nav-link block px-3 py-2.5 rounded-lg text-sm font-semibold text-crimson bg-crimson-soft">Report & Draft</a>
+      <a href="#laws" class="mobile-nav-link block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-700 hover:bg-slate-100">Laws & Rights</a>
+      <a href="#steps" class="mobile-nav-link block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-700 hover:bg-slate-100">Complaint Steps</a>
+      <a href="#prevention" class="mobile-nav-link block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-700 hover:bg-slate-100">Prevention</a>
+      <a href="#awareness" class="mobile-nav-link block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-700 hover:bg-slate-100">Awareness</a>
+      <a href="#support" class="mobile-nav-link block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-700 hover:bg-slate-100">Support</a>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main>
+    <!-- 1. HERO & KEY STATISTICS -->
+    <section id="home" class="relative overflow-hidden bg-gradient-to-br from-navy-soft via-white to-crimson-soft/40 border-b border-slate-200 py-14 sm:py-20">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-4xl mx-auto">
+          <div class="inline-flex flex-wrap items-center justify-center gap-2 bg-white border border-slate-200 shadow-sm rounded-full px-4 py-1.5 text-xs font-semibold text-navy mb-6">
+            <span class="w-2 h-2 rounded-full bg-crimson"></span>
+            <span>MUHS - Aavishkar 2026</span>
+            <span class="text-slate-300">•</span>
+            <span>Category: Commerce, Management & Law</span>
+            <span class="text-slate-300">•</span>
+            <span>Level: UG</span>
+          </div>
+
+          <h1 class="text-3xl sm:text-5xl lg:text-6xl font-extrabold text-crimson tracking-tight leading-tight">
+            Violence Against Healthcare Workers
+          </h1>
+          <p class="mt-4 text-lg sm:text-xl font-medium text-navy/90 max-w-2xl mx-auto">
+            A Single Guide to Legal Help, Awareness, Reporting &amp; Prevention
+          </p>
+          <p class="mt-3 text-sm sm:text-base text-slate-600 max-w-2xl mx-auto">
+            Helping doctors, dentists, nurses, and interns record incidents in order, preserve proof, understand applicable Indian laws, draft formal complaints, and stay safe.
+          </p>
+
+          <div class="mt-8 flex flex-col sm:flex-row items-center justify-center gap-3.5">
+            <a href="#report" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-crimson hover:bg-crimson-dark text-white font-semibold px-6 py-3.5 rounded-xl shadow-md hover:shadow-lg transition">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg>
+              Record an Incident &amp; Draft Complaint
+            </a>
+            <a href="#laws" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-white hover:bg-navy-soft text-navy border border-navy/20 font-semibold px-6 py-3.5 rounded-xl shadow-sm transition">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 6l3 1m0 0l-3 9a5.002 5.002 0 006.001 0M6 7l3 9M6 7l6-2m6 2l3-1m-3 1l-3 9a5.002 5.002 0 006.001 0M18 7l3 9m-3-9l-6-2m0-2v2m0 16V5m0 16H9m3 0h3"/></svg>
+              Know Your Legal Rights
+            </a>
+          </div>
+        </div>
+
+        <!-- Impact Statistics Cards -->
+        <div class="mt-12 grid grid-cols-1 md:grid-cols-3 gap-5">
+          <div class="bg-offwhite border border-slate-200 rounded-2xl p-6 shadow-card hover:-translate-y-0.5 transition">
+            <div class="flex items-start justify-between">
+              <div>
+                <p class="text-4xl font-extrabold text-crimson">55%</p>
+                <p class="mt-1 text-sm font-semibold text-navy">Faced Violence First-Hand</p>
+              </div>
+              <div class="p-2.5 rounded-xl bg-crimson-soft text-crimson">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z"/></svg>
+              </div>
+            </div>
+            <p class="mt-3 text-xs text-slate-600 leading-relaxed">
+              Out of <strong>5,405</strong> health workers surveyed globally in the <em>ViSHWaS</em> study experienced violence directly at work.
+            </p>
+          </div>
+
+          <div class="bg-offwhite border border-slate-200 rounded-2xl p-6 shadow-card hover:-translate-y-0.5 transition">
+            <div class="flex items-start justify-between">
+              <div>
+                <p class="text-4xl font-extrabold text-navy">48%</p>
+                <p class="mt-1 text-sm font-semibold text-navy">Did Not Report</p>
+              </div>
+              <div class="p-2.5 rounded-xl bg-navy-soft text-navy">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M18.364 18.364A9 9 0 005.636 5.636m12.728 12.728A9 9 0 015.636 5.636m12.728 12.728L5.636 5.636"/></svg>
+              </div>
+            </div>
+            <p class="mt-3 text-xs text-slate-600 leading-relaxed">
+              Nearly half of surveyed doctors in India did not report workplace violence (<em>PubMed 40761730</em>), often due to fear or lack of support.
+            </p>
+          </div>
+
+          <div class="bg-offwhite border border-slate-200 rounded-2xl p-6 shadow-card hover:-translate-y-0.5 transition">
+            <div class="flex items-start justify-between">
+              <div>
+                <p class="text-4xl font-extrabold text-tealmed">4,200+</p>
+                <p class="mt-1 text-sm font-semibold text-navy">Direct Victims (ICRC)</p>
+              </div>
+              <div class="p-2.5 rounded-xl bg-tealmed-soft text-tealmed">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+              </div>
+            </div>
+            <p class="mt-3 text-xs text-slate-600 leading-relaxed">
+              ICRC (2012–2014, 11 countries): <strong>50%</strong> in/around facilities, <strong>598</strong> killed/beaten/wounded, <strong>700+</strong> medical transports affected.
+            </p>
+          </div>
+        </div>
+
+        <!-- Aim & Method Callout -->
+        <div class="mt-6 bg-white border-l-4 border-tealmed rounded-2xl p-5 sm:p-6 shadow-sm flex flex-col sm:flex-row items-start sm:items-center gap-4">
+          <div class="w-11 h-11 rounded-xl bg-tealmed-soft text-tealmed flex items-center justify-center shrink-0">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-6 9l2 2 4-4"/></svg>
+          </div>
+          <div>
+            <h2 class="text-sm font-bold uppercase tracking-wider text-tealmed">Aim &amp; Method</h2>
+            <p class="text-sm text-slate-700 mt-0.5 leading-relaxed">
+              To develop a user-friendly website that helps <strong>doctors, dentists, nurses, and interns</strong> record incidents in order, preserve proof, find legal help, stay aware, and prevent violence. Every section below translates the research poster into a real-world actionable tool.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. FORMS OF VIOLENCE & WHY DON'T DOCTORS REPORT? -->
+    <section class="py-14 sm:py-18 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+        <!-- Interactive Forms of Violence -->
+        <div class="lg:col-span-7">
+          <div class="mb-6">
+            <span class="text-xs font-bold uppercase tracking-wider text-crimson">Recognise &amp; Act</span>
+            <h2 class="text-2xl sm:text-3xl font-extrabold text-navy mt-1">Forms of Violence</h2>
+            <p class="text-sm text-slate-600 mt-1">Click any card to view the applicable Indian laws and recommended immediate action.</p>
+          </div>
+
+          <div class="grid grid-cols-2 sm:grid-cols-3 gap-4" id="violence-cards">
+            <button data-type="verbal" class="violence-card text-left bg-offwhite border-2 border-slate-200 hover:border-crimson rounded-2xl p-4 shadow-sm transition group focus:outline-none">
+              <div class="w-10 h-10 rounded-xl bg-crimson-soft text-crimson flex items-center justify-center mb-3 group-hover:scale-105 transition">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M8 10h.01M12 10h.01M16 10h.01M9 16H5a2 2 0 01-2-2V6a2 2 0 012-2h14a2 2 0 012 2v8a2 2 0 01-2 2h-5l-5 5v-5z"/></svg>
+              </div>
+              <h3 class="font-bold text-sm text-navy">Verbal / Threats</h3>
+              <p class="text-xs text-slate-500 mt-1">Abusive language, yelling, intimidation</p>
+            </button>
+
+            <button data-type="assault" class="violence-card text-left bg-offwhite border-2 border-slate-200 hover:border-crimson rounded-2xl p-4 shadow-sm transition group focus:outline-none">
+              <div class="w-10 h-10 rounded-xl bg-crimson-soft text-crimson flex items-center justify-center mb-3 group-hover:scale-105 transition">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 9v2m0 4h.01M5.07 19h13.86c1.54 0 2.5-1.67 1.73-3L13.73 4c-.77-1.33-2.69-1.33-3.46 0L3.34 16c-.77 1.33.19 3 1.73 3z"/></svg>
+              </div>
+              <h3 class="font-bold text-sm text-navy">Assault</h3>
+              <p class="text-xs text-slate-500 mt-1">Physical attack, pushing, weapon injury</p>
+            </button>
+
+            <button data-type="harassment" class="violence-card text-left bg-offwhite border-2 border-slate-200 hover:border-crimson rounded-2xl p-4 shadow-sm transition group focus:outline-none">
+              <div class="w-10 h-10 rounded-xl bg-crimson-soft text-crimson flex items-center justify-center mb-3 group-hover:scale-105 transition">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z"/></svg>
+              </div>
+              <h3 class="font-bold text-sm text-navy">Harassment</h3>
+              <p class="text-xs text-slate-500 mt-1">Unwelcome conduct, sexual harassment</p>
+            </button>
+
+            <button data-type="stalking" class="violence-card text-left bg-offwhite border-2 border-slate-200 hover:border-crimson rounded-2xl p-4 shadow-sm transition group focus:outline-none">
+              <div class="w-10 h-10 rounded-xl bg-crimson-soft text-crimson flex items-center justify-center mb-3 group-hover:scale-105 transition">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"/><path stroke-linecap="round" stroke-linejoin="round" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z"/></svg>
+              </div>
+              <h3 class="font-bold text-sm text-navy">Stalking</h3>
+              <p class="text-xs text-slate-500 mt-1">Repeatedly following or monitoring</p>
+            </button>
+
+            <button data-type="property" class="violence-card text-left bg-offwhite border-2 border-slate-200 hover:border-crimson rounded-2xl p-4 shadow-sm transition group focus:outline-none">
+              <div class="w-10 h-10 rounded-xl bg-crimson-soft text-crimson flex items-center justify-center mb-3 group-hover:scale-105 transition">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"/></svg>
+              </div>
+              <h3 class="font-bold text-sm text-navy">Property Damage</h3>
+              <p class="text-xs text-slate-500 mt-1">Vandalising equipment, wards, vehicles</p>
+            </button>
+
+            <button data-type="online" class="violence-card text-left bg-offwhite border-2 border-slate-200 hover:border-crimson rounded-2xl p-4 shadow-sm transition group focus:outline-none">
+              <div class="w-10 h-10 rounded-xl bg-crimson-soft text-crimson flex items-center justify-center mb-3 group-hover:scale-105 transition">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 18h.01M8 21h8a2 2 0 002-2V5a2 2 0 00-2-2H8a2 2 0 00-2 2v14a2 2 0 002 2z"/></svg>
+              </div>
+              <h3 class="font-bold text-sm text-navy">Online Abuse</h3>
+              <p class="text-xs text-slate-500 mt-1">Defamatory posts, doxxing, cyber threats</p>
+            </button>
+          </div>
+
+          <!-- Dynamic Action Panel -->
+          <div id="violence-detail" class="mt-5 bg-white border border-navy/15 rounded-2xl p-5 shadow-card">
+            <div class="flex items-start justify-between gap-4">
+              <div>
+                <span id="vd-badge" class="inline-block text-[11px] font-bold uppercase tracking-wider px-2.5 py-0.5 rounded-full bg-crimson-soft text-crimson mb-2">Verbal / Threats</span>
+                <h4 id="vd-title" class="text-lg font-bold text-navy">Applicable Laws: BNS 2023 Section 351</h4>
+                <p id="vd-desc" class="text-sm text-slate-600 mt-1.5 leading-relaxed">
+                  Criminal intimidation — threatening someone with injury to person, reputation, or property to cause alarm.
+                </p>
+                <div class="mt-3 p-3 bg-tealmed-soft border border-tealmed-border rounded-xl">
+                  <p class="text-xs font-bold text-tealmed uppercase tracking-wide">Recommended Immediate Action</p>
+                  <p id="vd-action" class="text-sm text-slate-700 mt-0.5">Step back to a safe zone, alert security/colleagues, note exact words spoken and witnesses, and file a written report with your HOD.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Why Don't Doctors Report? -->
+        <div class="lg:col-span-5">
+          <div class="bg-white border border-crimson-border rounded-2xl p-6 shadow-card">
+            <div class="flex items-center gap-2.5 mb-4">
+              <div class="w-9 h-9 rounded-xl bg-crimson text-white flex items-center justify-center">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M8.228 9c.549-1.165 2.03-2 3.772-2 2.21 0 4 1.343 4 3 0 1.4-1.278 2.575-3.006 2.907-.542.104-.994.54-.994 1.093m0 3h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+              </div>
+              <h2 class="text-xl font-extrabold text-crimson">Why Don't Doctors Report?</h2>
+            </div>
+            <p class="text-xs text-slate-600 mb-5">Understanding the 6 key barriers helps hospitals build a safer, fear-free reporting culture:</p>
+
+            <ul class="space-y-3">
+              <li class="flex items-start gap-3 p-3 rounded-xl bg-crimson-soft/60 border border-crimson-border/60">
+                <span class="w-6 h-6 rounded-full bg-crimson text-white text-xs font-bold flex items-center justify-center shrink-0 mt-0.5">1</span>
+                <div>
+                  <p class="text-sm font-semibold text-navy">Belief that nothing will happen</p>
+                  <p class="text-xs text-slate-600">Perceived lack of strict action discourages filing complaints.</p>
+                </div>
+              </li>
+              <li class="flex items-start gap-3 p-3 rounded-xl bg-offwhite border border-slate-200">
+                <span class="w-6 h-6 rounded-full bg-navy text-white text-xs font-bold flex items-center justify-center shrink-0 mt-0.5">2</span>
+                <div>
+                  <p class="text-sm font-semibold text-navy">Little support from the organisation</p>
+                  <p class="text-xs text-slate-600">Absence of institutional backing or legal assistance.</p>
+                </div>
+              </li>
+              <li class="flex items-start gap-3 p-3 rounded-xl bg-offwhite border border-slate-200">
+                <span class="w-6 h-6 rounded-full bg-navy text-white text-xs font-bold flex items-center justify-center shrink-0 mt-0.5">3</span>
+                <div>
+                  <p class="text-sm font-semibold text-navy">Fear of retaliation</p>
+                  <p class="text-xs text-slate-600">Concern over personal safety, career impact, or further threats.</p>
+                </div>
+              </li>
+              <li class="flex items-start gap-3 p-3 rounded-xl bg-offwhite border border-slate-200">
+                <span class="w-6 h-6 rounded-full bg-navy text-white text-xs font-bold flex items-center justify-center shrink-0 mt-0.5">4</span>
+                <div>
+                  <p class="text-sm font-semibold text-navy">Not knowing where to complain</p>
+                  <p class="text-xs text-slate-600">Unclear reporting channels between HOD, IC, and Police.</p>
+                </div>
+              </li>
+              <li class="flex items-start gap-3 p-3 rounded-xl bg-offwhite border border-slate-200">
+                <span class="w-6 h-6 rounded-full bg-navy text-white text-xs font-bold flex items-center justify-center shrink-0 mt-0.5">5</span>
+                <div>
+                  <p class="text-sm font-semibold text-navy">Time &amp; stress of legal steps</p>
+                  <p class="text-xs text-slate-600">Heavy clinical workload leaves little energy for paperwork.</p>
+                </div>
+              </li>
+              <li class="flex items-start gap-3 p-3 rounded-xl bg-offwhite border border-slate-200">
+                <span class="w-6 h-6 rounded-full bg-navy text-white text-xs font-bold flex items-center justify-center shrink-0 mt-0.5">6</span>
+                <div>
+                  <p class="text-sm font-semibold text-navy">Proof is missing or lost</p>
+                  <p class="text-xs text-slate-600">CCTV overwritten or messages deleted before preserving them.</p>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. INTERACTIVE INCIDENT RECORDER & COMPLAINT DRAFT GENERATOR -->
+    <section id="report" class="py-14 sm:py-18 bg-navy-soft/60 border-y border-slate-200">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-3xl mx-auto mb-8">
+          <span class="text-xs font-bold uppercase tracking-wider text-tealmed">Interactive Legal Help Tool</span>
+          <h2 class="text-2xl sm:text-4xl font-extrabold text-navy mt-1">Incident Recorder &amp; Complaint Draft Generator</h2>
+          <p class="text-sm text-slate-600 mt-2">
+            Record events in chronological order, preserve proof, view auto-matched laws, and generate formal Hospital &amp; Police complaint letters. Everything is stored <strong>locally on your device only</strong>.
+          </p>
+        </div>
+
+        <!-- Tabs Navigation -->
+        <div class="flex flex-wrap items-center justify-center gap-2 mb-6 no-print" role="tablist">
+          <button onclick="switchTab('record')" id="tab-btn-record" class="tab-btn px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-navy text-white shadow-sm transition">
+            1. Record Incident &amp; Abuser Details
+          </button>
+          <button onclick="switchTab('matched')" id="tab-btn-matched" class="tab-btn px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-white text-slate-700 border border-slate-200 hover:bg-slate-50 transition">
+            2. Auto-Matched Legal Rights
+          </button>
+          <button onclick="switchTab('draft')" id="tab-btn-draft" class="tab-btn px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-white text-slate-700 border border-slate-200 hover:bg-slate-50 transition">
+            3. Ready Complaint Draft
+          </button>
+          <button onclick="switchTab('tracker')" id="tab-btn-tracker" class="tab-btn px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-white text-slate-700 border border-slate-200 hover:bg-slate-50 transition">
+            4. Case Tracker (<span id="tracker-count">0</span>)
+          </button>
+        </div>
+
+        <!-- Tool Container -->
+        <div class="bg-white rounded-3xl border border-slate-200 shadow-card overflow-hidden">
+
+          <!-- TAB 1: RECORD INCIDENT -->
+          <div id="tab-record" class="tab-panel p-6 sm:p-8">
+            <form id="incident-form" class="space-y-8">
+              <!-- Priority Alert Toggle -->
+              <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 p-4 rounded-2xl bg-crimson-soft border border-crimson-border">
+                <div>
+                  <h3 class="text-sm font-bold text-crimson flex items-center gap-1.5">
+                    <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 9v2m0 4h.01M5.07 19h13.86c1.54 0 2.5-1.67 1.73-3L13.73 4c-.77-1.33-2.69-1.33-3.46 0L3.34 16c-.77 1.33.19 3 1.73 3z"/></svg>
+                    Prioritise: Immediate Danger or Serious Injury?
+                  </h3>
+                  <p class="text-xs text-slate-600 mt-0.5">If anyone is currently injured or in danger, call <strong>112</strong> or hospital security immediately before filling this form.</p>
+                </div>
+                <label class="inline-flex items-center gap-2 cursor-pointer shrink-0">
+                  <input type="checkbox" id="inc-urgent" class="w-5 h-5 rounded accent-crimson" />
+                  <span class="text-xs font-bold text-crimson">Mark as High Priority</span>
+                </label>
+              </div>
+
+              <!-- Basic Details -->
+              <div>
+                <h3 class="text-base font-bold text-navy border-b border-slate-200 pb-2 mb-4">A. Basic Incident Details</h3>
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+                  <div>
+                    <label class="block text-xs font-semibold text-slate-700 mb-1">Date of Incident *</label>
+                    <input type="date" id="inc-date" required class="w-full rounded-xl border border-slate-300 px-3 py-2 text-sm focus:ring-2 focus:ring-navy focus:border-navy outline-none" />
+                  </div>
+                  <div>
+                    <label class="block text-xs font-semibold text-slate-700 mb-1">Time of Incident *</label>
+                    <input type="time" id="inc-time" required class="w-full rounded-xl border border-slate-300 px-3 py-2 text-sm focus:ring-2 focus:ring-navy focus:border-navy outline-none" />
+                  </div>
+                  <div>
+                    <label class="block text-xs font-semibold text-slate-700 mb-1">Your Name *</label>
+                    <input type="text" id="inc-name" placeholder="Dr. / Nurse Name" required class="w-full rounded-xl border border-slate-300 px-3 py-2 text-sm focus:ring-2 focus:ring-navy focus:border-navy outline-none" />
+                  </div>
+                  <div>
+                    <label class="block text-xs font-semibold text-slate-700 mb-1">Your Role *</label>
+                    <select id="inc-role" class="w-full rounded-xl border border-slate-300 px-3 py-2 text-sm focus:ring-2 focus:ring-navy focus:border-navy outline-none bg-white">
+                      <option value="Doctor">Doctor</option>
+                      <option value="Dentist">Dentist</option>
+                      <option value="Nurse">Nurse</option>
+                      <option value="Intern / Resident">Intern / Resident</option>
+                      <option value="Support / Paramedical Staff">Support / Paramedical Staff</option>
+                    </select>
+                  </div>
+                  <div class="sm:col-span-2">
+                    <label class="block text-xs font-semibold text-slate-700 mb-1">Hospital / Clinic Name &amp; Location *</label>
+                    <input type="text" id="inc-hospital" placeholder="e.g., Civil Hospital, Casualty Ward, City" required class="w-full rounded-xl border border-slate-300 px-3 py-2 text-sm focus:ring-2 focus:ring-navy focus:border-navy outline-none" />
+                  </div>
+                  <div class="sm:col-span-2">
+                    <label class="block text-xs font-semibold text-slate-700 mb-1">Department / Ward</label>
+                    <input type="text" id="inc-dept" placeholder="e.g., Emergency / ICU / OPD / Dental" class="w-full rounded-xl border border-slate-300 px-3 py-2 text-sm focus:ring-2 focus:ring-navy focus:border-navy outline-none" />
+                  </div>
+                </div>
+              </div>
+
+              <!-- Type of Violence Checkboxes -->
+              <div>
+                <h3 class="text-base font-bold text-navy border-b border-slate-200 pb-2 mb-3">B. Type(s) of Violence Faced</h3>
+                <p class="text-xs text-slate-500 mb-3">Select all that apply. This automatically updates your matched Indian laws in Tab 2.</p>
+                <div class="grid grid-cols-2 sm:grid-cols-3 gap-3">
+                  <label class="flex items-center gap-2.5 p-3 rounded-xl border border-slate-200 hover:bg-slate-50 cursor-pointer">
+                    <input type="checkbox" name="vtype" value="verbal" checked class="w-4 h-4 accent-crimson" />
+                    <span class="text-sm font-medium text-slate-700">Verbal / Threats</span>
+                  </label>
+                  <label class="flex items-center gap-2.5 p-3 rounded-xl border border-slate-200 hover:bg-slate-50 cursor-pointer">
+                    <input type="checkbox" name="vtype" value="assault" class="w-4 h-4 accent-crimson" />
+                    <span class="text-sm font-medium text-slate-700">Physical Assault</span>
+                  </label>
+                  <label class="flex items-center gap-2.5 p-3 rounded-xl border border-slate-200 hover:bg-slate-50 cursor-pointer">
+                    <input type="checkbox" name="vtype" value="harassment" class="w-4 h-4 accent-crimson" />
+                    <span class="text-sm font-medium text-slate-700">Sexual / Workplace Harassment</span>
+                  </label>
+                  <label class="flex items-center gap-2.5 p-3 rounded-xl border border-slate-200 hover:bg-slate-50 cursor-pointer">
+                    <input type="checkbox" name="vtype" value="stalking" class="w-4 h-4 accent-crimson" />
+                    <span class="text-sm font-medium text-slate-700">Stalking</span>
+                  </label>
+                  <label class="flex items-center gap-2.5 p-3 rounded-xl border border-slate-200 hover:bg-slate-50 cursor-pointer">
+                    <input type="checkbox" name="vtype" value="property" class="w-4 h-4 accent-crimson" />
+                    <span class="text-sm font-medium text-slate-700">Property Damage</span>
+                  </label>
+                  <label class="flex items-center gap-2.5 p-3 rounded-xl border border-slate-200 hover:bg-slate-50 cursor-pointer">
+                    <input type="checkbox" name="vtype" value="online" class="w-4 h-4 accent-crimson" />
+                    <span class="text-sm font-medium text-slate-700">Online Abuse / Defamation</span>
+                  </label>
+                </div>
+              </div>
+
+              <!-- Chronological Events & Witnesses -->
+              <div class="grid grid-cols-1 lg:grid-cols-2 gap-4">
+                <div>
+                  <label class="block text-xs font-semibold text-slate-700 mb-1">Chronological Sequence of Events *</label>
+                  <textarea id="inc-events" rows="4" placeholder="Describe step-by-step what happened in order, including exact words/threats..." class="w-full rounded-xl border border-slate-300 px-3 py-2 text-sm focus:ring-2 focus:ring-navy focus:border-navy outline-none"></textarea>
+                </div>
+                <div>
+                  <label class="block text-xs font-semibold text-slate-700 mb-1">Witnesses (Names, Roles, Contact)</label>
+                  <textarea id="inc-witnesses" rows="4" placeholder="e.g., Security Guard Ramesh, Staff Nurse Priya..." class="w-full rounded-xl border border-slate-300 px-3 py-2 text-sm focus:ring-2 focus:ring-navy focus:border-navy outline-none"></textarea>
+                </div>
+              </div>
+
+              <!-- Confidential Abuser Details -->
+              <div class="bg-slate-50 border border-slate-200 rounded-2xl p-5">
+                <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-4">
+                  <h3 class="text-base font-bold text-navy flex items-center gap-2">
+                    <svg class="w-5 h-5 text-crimson" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"/></svg>
+                    C. Stay Alert: Record the Abuser (Confidential)
+                  </h3>
+                  <span class="inline-flex items-center gap-1 text-[11px] font-semibold bg-tealmed-soft text-tealmed border border-tealmed-border px-2.5 py-1 rounded-full">
+                    Kept Private • Local Device Only
+                  </span>
+                </div>
+                <p class="text-xs text-slate-600 mb-4">
+                  Note whatever is safely available. Visible only to authorised reviewers, security, and police. <strong>Never post publicly. Never risk your safety to collect.</strong>
+                </p>
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+                  <div>
+                    <label class="block text-xs font-semibold text-slate-700 mb-1">Name, Age &amp; Relation to Patient</label>
+                    <input type="text" id="ab-name" placeholder="If known" class="w-full rounded-xl border border-slate-300 bg-white px-3 py-2 text-sm outline-none focus:ring-2 focus:ring-navy" />
+                  </div>
+                  <div>
+                    <label class="block text-xs font-semibold text-slate-700 mb-1">Appearance / Clothing / Marks</label>
+                    <input type="text" id="ab-appearance" placeholder="e.g., Red shirt, height, beard" class="w-full rounded-xl border border-slate-300 bg-white px-3 py-2 text-sm outline-none focus:ring-2 focus:ring-navy" />
+                  </div>
+                  <div>
+                    <label class="block text-xs font-semibold text-slate-700 mb-1">Phone / Social Media Profile</label>
+                    <input type="text" id="ab-contact" placeholder="Number or handle" class="w-full rounded-xl border border-slate-300 bg-white px-3 py-2 text-sm outline-none focus:ring-2 focus:ring-navy" />
+                  </div>
+                  <div>
+                    <label class="block text-xs font-semibold text-slate-700 mb-1">Vehicle Number</label>
+                    <input type="text" id="ab-vehicle" placeholder="e.g., MH 12 AB 1234" class="w-full rounded-xl border border-slate-300 bg-white px-3 py-2 text-sm outline-none focus:ring-2 focus:ring-navy" />
+                  </div>
+                  <div>
+                    <label class="block text-xs font-semibold text-slate-700 mb-1">Exact Words, Threats &amp; Weapon</label>
+                    <input type="text" id="ab-weapon" placeholder="If any" class="w-full rounded-xl border border-slate-300 bg-white px-3 py-2 text-sm outline-none focus:ring-2 focus:ring-navy" />
+                  </div>
+                  <div>
+                    <label class="block text-xs font-semibold text-slate-700 mb-1">Earlier Incidents / Repeat Behaviour</label>
+                    <input type="text" id="ab-repeat" placeholder="Prior threats or complaints" class="w-full rounded-xl border border-slate-300 bg-white px-3 py-2 text-sm outline-none focus:ring-2 focus:ring-navy" />
+                  </div>
+                </div>
+              </div>
+
+              <!-- Proof Preservation Checklist -->
+              <div class="bg-tealmed-soft/50 border border-tealmed-border rounded-2xl p-5">
+                <h3 class="text-base font-bold text-tealmed mb-3">D. Preserve Proof Checklist</h3>
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 mb-4">
+                  <label class="flex items-center gap-2 text-xs sm:text-sm text-slate-700 cursor-pointer">
+                    <input type="checkbox" class="proof-check w-4 h-4 accent-tealmed" value="Photos of injuries / damage" />
+                    Photos of injuries/damage
+                  </label>
+                  <label class="flex items-center gap-2 text-xs sm:text-sm text-slate-700 cursor-pointer">
+                    <input type="checkbox" class="proof-check w-4 h-4 accent-tealmed" value="Messages / Call logs / Screenshots" />
+                    Messages / Screenshots
+                  </label>
+                  <label class="flex items-center gap-2 text-xs sm:text-sm text-slate-700 cursor-pointer">
+                    <input type="checkbox" class="proof-check w-4 h-4 accent-tealmed" value="Medical Examination Report (MLC)" />
+                    Medical Report (MLC)
+                  </label>
+                  <label class="flex items-center gap-2 text-xs sm:text-sm text-slate-700 cursor-pointer">
+                    <input type="checkbox" class="proof-check w-4 h-4 accent-tealmed" value="Audio / CCTV location noted" />
+                    Audio / CCTV notes
+                  </label>
+                </div>
+
+                <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pt-3 border-t border-tealmed-border/60">
+                  <label class="flex items-center gap-2.5 text-xs font-semibold text-navy cursor-pointer">
+                    <input type="checkbox" id="cctv-reminder" checked class="w-4 h-4 accent-crimson" />
+                    Include formal request in draft: "Preserve CCTV footage in writing immediately"
+                  </label>
+                  <div>
+                    <label class="inline-flex items-center gap-2 text-xs font-semibold text-tealmed bg-white border border-tealmed-border px-3 py-2 rounded-xl cursor-pointer hover:bg-tealmed-soft transition">
+                      <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M15.172 7l-6.586 6.586a2 2 0 102.828 2.828l6.414-6.586a4 4 0 00-5.656-5.656l-6.415 6.585a6 6 0 108.486 8.486L20.5 13"/></svg>
+                      Attach File Names (Local Checklist)
+                      <input type="file" id="proof-files" multiple class="hidden" />
+                    </label>
+                  </div>
+                </div>
+                <div id="attached-files-list" class="mt-2 text-xs text-slate-600"></div>
+              </div>
+
+              <!-- Action Buttons -->
+              <div class="flex flex-wrap items-center justify-end gap-3">
+                <button type="button" onclick="saveCaseToTracker()" class="px-5 py-2.5 rounded-xl bg-tealmed hover:bg-tealmed-dark text-white text-sm font-semibold shadow-sm transition">
+                  Save to Local Case Tracker
+                </button>
+                <button type="button" onclick="switchTab('matched')" class="px-5 py-2.5 rounded-xl bg-navy hover:bg-navy-dark text-white text-sm font-semibold shadow-sm transition">
+                  Next: View Matched Laws &rarr;
+                </button>
+                <button type="button" onclick="switchTab('draft')" class="px-5 py-2.5 rounded-xl bg-crimson hover:bg-crimson-dark text-white text-sm font-semibold shadow-sm transition">
+                  Generate Complaint Drafts &rarr;
+                </button>
+              </div>
+            </form>
+          </div>
+
+          <!-- TAB 2: AUTO-MATCHED LEGAL RIGHTS -->
+          <div id="tab-matched" class="tab-panel hidden p-6 sm:p-8">
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-6">
+              <div>
+                <h3 class="text-xl font-extrabold text-navy">Auto-Matched Laws Based on Your Selection</h3>
+                <p class="text-sm text-slate-600">Plain-language summary of Indian laws that may protect you for the violence type(s) checked.</p>
+              </div>
+              <button onclick="switchTab('draft')" class="self-start px-4 py-2 rounded-xl bg-crimson text-white text-xs font-semibold hover:bg-crimson-dark transition">
+                Proceed to Complaint Draft &rarr;
+              </button>
+            </div>
+            <div id="matched-laws-container" class="grid grid-cols-1 md:grid-cols-2 gap-4">
+              <!-- Populated dynamically via JS -->
+            </div>
+          </div>
+
+          <!-- TAB 3: READY COMPLAINT DRAFT -->
+          <div id="tab-draft" class="tab-panel hidden p-6 sm:p-8">
+            <div class="flex flex-wrap items-center justify-between gap-4 mb-6 no-print">
+              <div class="flex items-center gap-2">
+                <button onclick="setDraftMode('hospital')" id="draft-mode-hospital" class="px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-navy text-white transition">
+                  (a) Hospital Authority / HOD
+                </button>
+                <button onclick="setDraftMode('police')" id="draft-mode-police" class="px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 transition">
+                  (b) Police Station (FIR / Zero FIR)
+                </button>
+              </div>
+              <div class="flex items-center gap-2">
+                <button onclick="copyDraft()" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-tealmed hover:bg-tealmed-dark text-white text-xs font-semibold transition">
+                  <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z"/></svg>
+                  Copy to Clipboard
+                </button>
+                <button onclick="window.print()" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-navy hover:bg-navy-dark text-white text-xs font-semibold transition">
+                  <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M17 17h2a2 2 0 002-2v-4a2 2 0 00-2-2H5a2 2 0 00-2 2v4a2 2 0 002 2h2m2 4h6a2 2 0 002-2v-4a2 2 0 00-2-2H9a2 2 0 00-2 2v4a2 2 0 002 2zm8-12V5a2 2 0 00-2-2H9a2 2 0 00-2 2v4h10z"/></svg>
+                  Print / Save as PDF
+                </button>
+              </div>
+            </div>
+
+            <div id="print-area" class="bg-offwhite border border-slate-300 rounded-2xl p-6 sm:p-8 shadow-inner">
+              <p class="text-xs text-slate-500 mb-3 no-print">You can edit the draft directly below before copying or printing:</p>
+              <textarea id="draft-output" rows="20" class="w-full bg-white border border-slate-200 rounded-xl p-5 font-mono text-xs sm:text-sm text-slate-800 leading-relaxed focus:ring-2 focus:ring-navy outline-none"></textarea>
+            </div>
+          </div>
+
+          <!-- TAB 4: CASE TRACKER -->
+          <div id="tab-tracker" class="tab-panel hidden p-6 sm:p-8">
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-6">
+              <div>
+                <h3 class="text-xl font-extrabold text-navy">Local Case Tracker</h3>
+                <p class="text-xs text-slate-600">Saved privately in your browser's localStorage. Track complaint statuses and follow-up reminders.</p>
+              </div>
+              <button onclick="switchTab('record')" class="self-start px-4 py-2 rounded-xl bg-navy text-white text-xs font-semibold hover:bg-navy-dark transition">
+                + Record New Incident
+              </button>
+            </div>
+            <div id="tracker-list" class="space-y-4">
+              <!-- Populated dynamically via JS -->
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. INTERACTIVE 6-STEP COMPLAINT GUIDE -->
+    <section id="steps" class="py-14 sm:py-18 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-8">
+        <div>
+          <span class="text-xs font-bold uppercase tracking-wider text-navy">Action Roadmap</span>
+          <h2 class="text-2xl sm:text-3xl font-extrabold text-navy mt-1">6-Step Complaint Guide</h2>
+          <p class="text-sm text-slate-600 mt-1">Check off each step as you complete it to track your safety and reporting progress.</p>
+        </div>
+        <div class="w-full md:w-72">
+          <div class="flex justify-between text-xs font-semibold text-navy mb-1">
+            <span>Progress</span>
+            <span id="steps-progress-text">0 / 6 Completed</span>
+          </div>
+          <div class="w-full h-3 bg-slate-200 rounded-full overflow-hidden">
+            <div id="steps-progress-bar" class="h-full bg-tealmed rounded-full transition-all duration-300" style="width: 0%"></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+        <label class="step-card cursor-pointer bg-white border border-slate-200 hover:border-tealmed rounded-2xl p-5 shadow-sm flex items-start gap-3.5 transition">
+          <input type="checkbox" class="step-check w-5 h-5 mt-0.5 accent-tealmed shrink-0" />
+          <div>
+            <span class="text-xs font-bold text-crimson uppercase tracking-wider">Step 1</span>
+            <h3 class="font-bold text-navy text-base mt-0.5">Get safe; call security or 112</h3>
+            <p class="text-xs text-slate-600 mt-1">Move away from the aggressor immediately and alert hospital security or emergency police (112).</p>
+          </div>
+        </label>
+
+        <label class="step-card cursor-pointer bg-white border border-slate-200 hover:border-tealmed rounded-2xl p-5 shadow-sm flex items-start gap-3.5 transition">
+          <input type="checkbox" class="step-check w-5 h-5 mt-0.5 accent-tealmed shrink-0" />
+          <div>
+            <span class="text-xs font-bold text-navy uppercase tracking-wider">Step 2</span>
+            <h3 class="font-bold text-navy text-base mt-0.5">Inform HOD or hospital authority</h3>
+            <p class="text-xs text-slate-600 mt-1">Submit a written intimation and request immediate preservation of CCTV footage.</p>
+          </div>
+        </label>
+
+        <label class="step-card cursor-pointer bg-white border border-slate-200 hover:border-tealmed rounded-2xl p-5 shadow-sm flex items-start gap-3.5 transition">
+          <input type="checkbox" class="step-check w-5 h-5 mt-0.5 accent-tealmed shrink-0" />
+          <div>
+            <span class="text-xs font-bold text-navy uppercase tracking-wider">Step 3</span>
+            <h3 class="font-bold text-navy text-base mt-0.5">Get a medical examination</h3>
+            <p class="text-xs text-slate-600 mt-1">Document all injuries through a formal Medico-Legal Case (MLC) examination promptly.</p>
+          </div>
+        </label>
+
+        <label class="step-card cursor-pointer bg-white border border-slate-200 hover:border-tealmed rounded-2xl p-5 shadow-sm flex items-start gap-3.5 transition">
+          <input type="checkbox" class="step-check w-5 h-5 mt-0.5 accent-tealmed shrink-0" />
+          <div>
+            <span class="text-xs font-bold text-navy uppercase tracking-wider">Step 4</span>
+            <h3 class="font-bold text-navy text-base mt-0.5">Written police complaint &amp; FIR</h3>
+            <p class="text-xs text-slate-600 mt-1">Submit a signed written complaint and ask for an FIR (or a Zero FIR at any police station).</p>
+          </div>
+        </label>
+
+        <label class="step-card cursor-pointer bg-white border border-slate-200 hover:border-tealmed rounded-2xl p-5 shadow-sm flex items-start gap-3.5 transition">
+          <input type="checkbox" class="step-check w-5 h-5 mt-0.5 accent-tealmed shrink-0" />
+          <div>
+            <span class="text-xs font-bold text-navy uppercase tracking-wider">Step 5</span>
+            <h3 class="font-bold text-navy text-base mt-0.5">Sexual harassment: Internal Committee</h3>
+            <p class="text-xs text-slate-600 mt-1">Approach the workplace Internal Committee (IC) under the POSH Act, 2013 or SHe-Box.</p>
+          </div>
+        </label>
+
+        <label class="step-card cursor-pointer bg-white border border-slate-200 hover:border-tealmed rounded-2xl p-5 shadow-sm flex items-start gap-3.5 transition">
+          <input type="checkbox" class="step-check w-5 h-5 mt-0.5 accent-tealmed shrink-0" />
+          <div>
+            <span class="text-xs font-bold text-tealmed uppercase tracking-wider">Step 6</span>
+            <h3 class="font-bold text-navy text-base mt-0.5">Follow up and escalate</h3>
+            <p class="text-xs text-slate-600 mt-1">Keep a signed copy/acknowledgement number, track status, and escalate if no action is taken.</p>
+          </div>
+        </label>
+      </div>
+    </section>
+
+    <!-- 5. LAWS THAT PROTECT YOU -->
+    <section id="laws" class="py-14 sm:py-18 bg-white border-y border-slate-200">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-3xl mx-auto mb-10">
+          <span class="text-xs font-bold uppercase tracking-wider text-navy">Indian Legal Framework</span>
+          <h2 class="text-2xl sm:text-3xl font-extrabold text-navy mt-1">Laws That Protect You</h2>
+          <p class="text-sm text-slate-600 mt-2">Key statutory provisions safeguarding healthcare workers in India, explained clearly.</p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-5">
+          <div class="bg-navy-soft/70 border border-navy/15 rounded-2xl p-6 shadow-sm flex flex-col">
+            <span class="inline-block self-start text-[11px] font-bold uppercase tracking-wider bg-navy text-white px-2.5 py-1 rounded-full mb-3">BNS, 2023</span>
+            <h3 class="font-bold text-navy text-lg">Bharatiya Nyaya Sanhita</h3>
+            <ul class="mt-3 space-y-2 text-xs text-slate-700 leading-relaxed">
+              <li><strong>Sec 115 &amp; 117:</strong> Voluntarily causing hurt and grievous hurt.</li>
+              <li><strong>Sec 351:</strong> Criminal intimidation &amp; verbal threats.</li>
+              <li><strong>Sec 324:</strong> Mischief / damage to hospital property.</li>
+              <li><strong>Sec 74, 75 &amp; 78:</strong> Assault on modesty, sexual harassment &amp; stalking of women.</li>
+            </ul>
+          </div>
+
+          <div class="bg-crimson-soft/60 border border-crimson-border rounded-2xl p-6 shadow-sm flex flex-col">
+            <span class="inline-block self-start text-[11px] font-bold uppercase tracking-wider bg-crimson text-white px-2.5 py-1 rounded-full mb-3">POSH Act, 2013</span>
+            <h3 class="font-bold text-navy text-lg">Workplace Harassment</h3>
+            <p class="mt-3 text-xs text-slate-700 leading-relaxed">
+              Protects women against sexual harassment at any workplace, including hospitals and clinics. Mandates an <strong>Internal Committee (IC)</strong> to inquire and act on complaints confidentially.
+            </p>
+          </div>
+
+          <div class="bg-tealmed-soft/60 border border-tealmed-border rounded-2xl p-6 shadow-sm flex flex-col">
+            <span class="inline-block self-start text-[11px] font-bold uppercase tracking-wider bg-tealmed text-white px-2.5 py-1 rounded-full mb-3">IT Act, 2000</span>
+            <h3 class="font-bold text-navy text-lg">Online Offences</h3>
+            <p class="mt-3 text-xs text-slate-700 leading-relaxed">
+              Covers certain cyber offences, online abuse, defamation, identity theft, and unauthorised sharing of images or private information. Report at <strong>cybercrime.gov.in</strong> or dial <strong>1930</strong>.
+            </p>
+          </div>
+
+          <div class="bg-offwhite border border-slate-300 rounded-2xl p-6 shadow-sm flex flex-col">
+            <span class="inline-block self-start text-[11px] font-bold uppercase tracking-wider bg-slate-800 text-white px-2.5 py-1 rounded-full mb-3">BNSS, 2023 • Sec 173</span>
+            <h3 class="font-bold text-navy text-lg">FIR &amp; Zero FIR</h3>
+            <p class="mt-3 text-xs text-slate-700 leading-relaxed">
+              Provides the legal right to register a First Information Report (FIR), including a <strong>Zero FIR</strong> at <em>any</em> police station regardless of where the incident occurred.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. PREVENTION & AWARENESS TOOLKIT -->
+    <section id="prevention" class="py-14 sm:py-18 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+        <!-- Prevention Checklist -->
+        <div class="bg-white border border-tealmed-border rounded-3xl p-6 sm:p-8 shadow-card">
+          <div class="flex items-center gap-3 mb-5">
+            <div class="w-10 h-10 rounded-xl bg-tealmed text-white flex items-center justify-center">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>
+            </div>
+            <div>
+              <h2 class="text-xl font-extrabold text-tealmed">Prevention Checklist</h2>
+              <p class="text-xs text-slate-600">Proactive measures for clinical safety &amp; de-escalation.</p>
+            </div>
+          </div>
+
+          <ul class="space-y-3 text-sm text-slate-700">
+            <li class="flex items-start gap-2.5">
+              <svg class="w-5 h-5 text-tealmed shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+              Explain condition, risks, costs and delays early and clearly.
+            </li>
+            <li class="flex items-start gap-2.5">
+              <svg class="w-5 h-5 text-tealmed shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+              Deliver bad news privately, with support present.
+            </li>
+            <li class="flex items-start gap-2.5">
+              <svg class="w-5 h-5 text-tealmed shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+              Limit visitors and control entry into sensitive wards.
+            </li>
+            <li class="flex items-start gap-2.5">
+              <svg class="w-5 h-5 text-tealmed shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+              Keep CCTV, alarms and trained security working round the clock.
+            </li>
+            <li class="flex items-start gap-2.5">
+              <svg class="w-5 h-5 text-tealmed shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+              Learn de-escalation; watch for raised voice, pacing or threats.
+            </li>
+            <li class="flex items-start gap-2.5">
+              <svg class="w-5 h-5 text-tealmed shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+              Do not face an agitated person alone; keep an exit clear.
+            </li>
+          </ul>
+        </div>
+
+        <!-- Awareness Action Cards -->
+        <div id="awareness" class="bg-white border border-navy/15 rounded-3xl p-6 sm:p-8 shadow-card">
+          <div class="flex items-center gap-3 mb-5">
+            <div class="w-10 h-10 rounded-xl bg-navy text-white flex items-center justify-center">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"/><path stroke-linecap="round" stroke-linejoin="round" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z"/></svg>
+            </div>
+            <div>
+              <h2 class="text-xl font-extrabold text-navy">Awareness Actions</h2>
+              <p class="text-xs text-slate-600">Building an informed, zero-tolerance healthcare environment.</p>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
+            <div class="p-4 rounded-2xl bg-offwhite border border-slate-200">
+              <h3 class="font-bold text-sm text-navy">Know Forms &amp; Rights</h3>
+              <p class="text-xs text-slate-600 mt-1">Recognise verbal, physical, and online abuse and know your legal protection.</p>
+            </div>
+            <div class="p-4 rounded-2xl bg-offwhite border border-slate-200">
+              <h3 class="font-bold text-sm text-navy">Zero-Tolerance Notices</h3>
+              <p class="text-xs text-slate-600 mt-1">Display visible helpline numbers and legal penalty notices in all wards.</p>
+            </div>
+            <div class="p-4 rounded-2xl bg-offwhite border border-slate-200">
+              <h3 class="font-bold text-sm text-navy">Train Staff &amp; Interns</h3>
+              <p class="text-xs text-slate-600 mt-1">Encourage reporting every incident, including verbal abuse.</p>
+            </div>
+            <div class="p-4 rounded-2xl bg-offwhite border border-slate-200">
+              <h3 class="font-bold text-sm text-navy">Patient Grievance Info</h3>
+              <p class="text-xs text-slate-600 mt-1">Teach patients and relatives how to raise grievances peacefully.</p>
+            </div>
+            <div class="sm:col-span-2 p-4 rounded-2xl bg-navy-soft border border-navy/15">
+              <h3 class="font-bold text-sm text-navy">Regular Workshops &amp; Campaigns</h3>
+              <p class="text-xs text-slate-600 mt-1">Conduct periodic mock drills, communication training, and legal literacy sessions.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. SUPPORT & HELPLINES DIRECTORY -->
+    <section id="support" class="py-14 sm:py-18 bg-navy text-white">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-3xl mx-auto mb-10">
+          <span class="text-xs font-bold uppercase tracking-wider text-tealmed-light">24/7 Assistance Directory</span>
+          <h2 class="text-2xl sm:text-3xl font-extrabold mt-1">Support &amp; Helplines</h2>
+          <p class="text-sm text-slate-300 mt-2">Direct contacts for emergency response, legal aid, cybercrime reporting, and workplace harassment.</p>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+          <a href="tel:112" class="bg-white/10 hover:bg-white/15 border border-white/15 rounded-2xl p-5 transition block">
+            <p class="text-xs font-semibold uppercase tracking-wider text-amber-300">Immediate Danger</p>
+            <p class="text-3xl font-extrabold mt-1">112</p>
+            <p class="text-xs text-slate-300 mt-1">National Emergency Helpline</p>
+          </a>
+          <a href="tel:181" class="bg-white/10 hover:bg-white/15 border border-white/15 rounded-2xl p-5 transition block">
+            <p class="text-xs font-semibold uppercase tracking-wider text-rose-300">Women's Safety</p>
+            <p class="text-3xl font-extrabold mt-1">181</p>
+            <p class="text-xs text-slate-300 mt-1">Women's Helpline (24/7)</p>
+          </a>
+          <a href="tel:1930" class="bg-white/10 hover:bg-white/15 border border-white/15 rounded-2xl p-5 transition block">
+            <p class="text-xs font-semibold uppercase tracking-wider text-sky-300">Cyber Abuse / Fraud</p>
+            <p class="text-3xl font-extrabold mt-1">1930</p>
+            <p class="text-xs text-slate-300 mt-1">cybercrime.gov.in</p>
+          </a>
+          <a href="tel:15100" class="bg-white/10 hover:bg-white/15 border border-white/15 rounded-2xl p-5 transition block">
+            <p class="text-xs font-semibold uppercase tracking-wider text-teal-300">Free Legal Aid</p>
+            <p class="text-3xl font-extrabold mt-1">15100</p>
+            <p class="text-xs text-slate-300 mt-1">NALSA Legal Aid Helpline</p>
+          </a>
+        </div>
+
+        <div class="mt-6 grid grid-cols-1 md:grid-cols-2 gap-4">
+          <div class="bg-white/5 border border-white/10 rounded-2xl p-5 flex items-center justify-between gap-4">
+            <div>
+              <h3 class="font-bold text-sm">SHe-Box Portal (Sexual Harassment)</h3>
+              <p class="text-xs text-slate-300 mt-0.5">Online complaint management system under Ministry of Women &amp; Child Development.</p>
+            </div>
+            <a href="https://shebox.wcd.gov.in" target="_blank" rel="noopener noreferrer" class="shrink-0 px-3.5 py-2 rounded-xl bg-white text-navy text-xs font-bold hover:bg-slate-100 transition">
+              shebox.wcd.gov.in
+            </a>
+          </div>
+          <div class="bg-white/5 border border-white/10 rounded-2xl p-5">
+            <h3 class="font-bold text-sm">Institutional &amp; Peer Support</h3>
+            <p class="text-xs text-slate-300 mt-1">Hospital Grievance / Internal Committee • Local Police Station • Indian Medical Association (IMA) • Mental Health Counselling</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer: Conclusion & Academic References -->
+  <footer class="bg-slate-900 text-slate-300 py-10 px-4 sm:px-6 lg:px-8 border-t border-slate-800">
+    <div class="max-w-7xl mx-auto">
+      <div class="bg-slate-800/70 border border-slate-700 rounded-2xl p-5 mb-8">
+        <p class="text-xs font-bold uppercase tracking-wider text-tealmed-light mb-1">Conclusion (Expected Outcome)</p>
+        <p class="text-sm text-white leading-relaxed">
+          "A single guide that encourages timely reporting, preserves proof, improves awareness and helps prevent violence, so that healthcare workers can work without fear."
+        </p>
+      </div>
+
+      <div class="text-xs text-slate-400 space-y-2 leading-relaxed">
+        <p><strong class="text-slate-200">MUHS - Aavishkar 2026</strong> • University Level Research Competition • Category: Commerce, Management and Law • Level: UG</p>
+        <p>
+          <strong class="text-slate-200">References:</strong>
+          1. <em>ViSHWaS</em>: Violence Study of Healthcare Workers and Systems, a global survey.
+          2. Workplace violence targeting doctors in India: a cross-sectional survey, <em>PubMed 40761730</em>.
+          3. Bharatiya Nyaya Sanhita (BNS) and BNSS, 2023; POSH Act, 2013; IT Act, 2000.
+          4. Infographic: ICRC, figures for 2012–2014 from 11 countries.
+        </p>
+        <p class="pt-2 text-slate-500">Disclaimer: This web application is an educational and legal-awareness research prototype. It does not constitute formal legal advice.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating SOS Button -->
+  <button onclick="openSafetyModal()" aria-label="Open Safety First Modal" class="fixed bottom-5 right-5 z-30 no-print inline-flex items-center gap-2 bg-crimson hover:bg-crimson-dark text-white font-bold text-xs px-4 py-3 rounded-full shadow-lg hover:shadow-xl transition">
+    <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 9v3.75m0 3.75h.007M10.29 3.86L1.82 18a2 2 0 001.71 3h16.94a2 2 0 001.71-3L13.71 3.86a2 2 0 00-3.42 0z"/></svg>
+    SOS / Safety First
+  </button>
+
+  <!-- Safety First Modal -->
+  <div id="safety-modal" class="hidden fixed inset-0 z-50 flex items-center justify-center p-4 bg-slate-900/60 backdrop-blur-sm">
+    <div class="bg-white rounded-3xl max-w-md w-full p-6 shadow-2xl border border-slate-200">
+      <div class="flex items-center justify-between mb-4">
+        <h3 class="text-lg font-extrabold text-crimson flex items-center gap-2">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 9v3.75m0 3.75h.007M10.29 3.86L1.82 18a2 2 0 001.71 3h16.94a2 2 0 001.71-3L13.71 3.86a2 2 0 00-3.42 0z"/></svg>
+          Safety First Reminder
+        </h3>
+        <button onclick="closeSafetyModal()" class="text-slate-400 hover:text-slate-700 p-1 rounded-lg">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>
+        </button>
+      </div>
+      <p class="text-sm text-slate-700 leading-relaxed mb-4">
+        Your personal safety comes before paperwork. <strong>Never risk your safety to collect proof or confront an agitated person alone.</strong>
+      </p>
+      <div class="grid grid-cols-2 gap-2.5 mb-5">
+        <a href="tel:112" class="text-center py-2.5 rounded-xl bg-crimson text-white font-bold text-sm hover:bg-crimson-dark transition">Call 112 (Emergency)</a>
+        <a href="tel:181" class="text-center py-2.5 rounded-xl bg-navy text-white font-bold text-sm hover:bg-navy-dark transition">Call 181 (Women)</a>
+        <a href="tel:1930" class="text-center py-2.5 rounded-xl bg-slate-100 text-navy font-semibold text-xs hover:bg-slate-200 transition">Cyber: 1930</a>
+        <a href="tel:15100" class="text-center py-2.5 rounded-xl bg-tealmed-soft text-tealmed font-semibold text-xs hover:bg-tealmed-border transition">NALSA: 15100</a>
+      </div>
+      <button onclick="closeSafetyModal()" class="w-full py-2.5 rounded-xl border border-slate-300 text-slate-700 text-sm font-semibold hover:bg-slate-50 transition">Close</button>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="fixed bottom-20 left-1/2 -translate-x-1/2 z-50 hidden bg-slate-900 text-white text-xs font-semibold px-4 py-2.5 rounded-full shadow-lg"></div>
+
+  <!-- Application Logic -->
+  <script>
+    // Mobile menu toggle
+    const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    mobileMenuBtn.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+    });
+    document.querySelectorAll('.mobile-nav-link').forEach(link => {
+      link.addEventListener('click', () => mobileMenu.classList.add('hidden'));
+    });
+
+    // Toast notification helper
+    function showToast(msg) {
+      const toast = document.getElementById('toast');
+      toast.textContent = msg;
+      toast.classList.remove('hidden');
+      setTimeout(() => toast.classList.add('hidden'), 2800);
+    }
+
+    // Safety Modal helpers
+    function openSafetyModal() {
+      document.getElementById('safety-modal').classList.remove('hidden');
+    }
+    function closeSafetyModal() {
+      document.getElementById('safety-modal').classList.add('hidden');
+    }
+
+    // Data mapping for Violence Types -> Laws & Actions
+    const violenceLawData = {
+      verbal: {
+        badge: 'Verbal / Threats',
+        title: 'BNS 2023 — Section 351 (Criminal Intimidation)',
+        desc: 'Covers verbal threats of injury to person, reputation, or property intended to cause alarm or compel action.',
+        action: 'Step back to a safe zone, alert security/colleagues, note exact words spoken and witnesses, and report in writing to your HOD.',
+        portal: 'Hospital Authority / Police (112)'
+      },
+      assault: {
+        badge: 'Physical Assault',
+        title: 'BNS 2023 — Sections 115 & 117 (Hurt & Grievous Hurt)',
+        desc: 'Punishes voluntarily causing bodily pain, injury, or grievous hurt. Always pair with a formal Medico-Legal Case (MLC) exam.',
+        action: 'Get safe immediately, call 112 and security, undergo medical examination (MLC), preserve CCTV in writing, and file an FIR / Zero FIR.',
+        portal: 'Emergency 112 / Police Station (BNSS Sec 173)'
+      },
+      harassment: {
+        badge: 'Harassment',
+        title: 'POSH Act, 2013 & BNS 2023 — Sections 74 & 75',
+        desc: 'Protects against unwelcome physical contact, sexual harassment, and assault on modesty at the workplace.',
+        action: 'Approach your hospital Internal Committee (IC) under POSH Act or file online via SHe-Box (shebox.wcd.gov.in).',
+        portal: 'Internal Committee / SHe-Box / Women Helpline 181'
+      },
+      stalking: {
+        badge: 'Stalking',
+        title: 'BNS 2023 — Section 78 (Stalking)',
+        desc: 'Covers repeatedly following, contacting, or monitoring a woman physically or electronically despite clear disinterest.',
+        action: 'Avoid travelling alone, log dates/times/vehicle details safely, alert security, and file a written complaint or call 181.',
+        portal: 'Women Helpline 181 / Police (Zero FIR)'
+      },
+      property: {
+        badge: 'Property Damage',
+        title: 'BNS 2023 — Section 324 (Mischief / Damage)',
+        desc: 'Punishes intentional destruction or damage to hospital equipment, wards, furniture, or personal vehicles.',
+        action: 'Take safe photographs of the damage, preserve CCTV footage immediately via written request to the HOD, and file a police complaint.',
+        portal: 'Hospital Administration / Police'
+      },
+      online: {
+        badge: 'Online Abuse',
+        title: 'IT Act, 2000 (Cyber Offences)',
+        desc: 'Covers online abuse, cyber threats, defamatory posts, impersonation, and unauthorised sharing of personal data.',
+        action: 'Take timestamped screenshots (including URLs/handles), do not engage publicly, and report on cybercrime.gov.in or call 1930.',
+        portal: 'Cyber Helpline 1930 / cybercrime.gov.in'
+      }
+    };
+
+    // Interactive Forms of Violence Cards
+    const violenceCards = document.querySelectorAll('.violence-card');
+    violenceCards.forEach(card => {
+      card.addEventListener('click', () => {
+        violenceCards.forEach(c => c.classList.remove('border-crimson', 'bg-crimson-soft/30'));
+        card.classList.add('border-crimson', 'bg-crimson-soft/30');
+        const info = violenceLawData[card.dataset.type];
+        document.getElementById('vd-badge').textContent = info.badge;
+        document.getElementById('vd-title').textContent = 'Applicable Laws: ' + info.title;
+        document.getElementById('vd-desc').textContent = info.desc;
+        document.getElementById('vd-action').textContent = info.action;
+      });
+    });
+    // Highlight first card initially
+    if (violenceCards.length) {
+      violenceCards[0].classList.add('border-crimson', 'bg-crimson-soft/30');
+    }
+
+    // Set default date & time in form
+    (function setDefaultDateTime() {
+      const now = new Date();
+      document.getElementById('inc-date').value = now.toISOString().split('T')[0];
+      document.getElementById('inc-time').value = now.toTimeString().slice(0, 5);
+    })();
+
+    // File attachment names display
+    document.getElementById('proof-files').addEventListener('change', (e) => {
+      const files = Array.from(e.target.files);
+      const list = document.getElementById('attached-files-list');
+      if (!files.length) {
+        list.textContent = '';
+        return;
+      }
+      list.innerHTML = '<strong>Files noted for proof checklist:</strong> ' + files.map(f => f.name).join(', ');
+    });
+
+    // Tab switching
+    let currentDraftMode = 'hospital';
+    function switchTab(tab) {
+      document.querySelectorAll('.tab-panel').forEach(p => p.classList.add('hidden'));
+      document.querySelectorAll('.tab-btn').forEach(b => {
+        b.classList.remove('bg-navy', 'text-white');
+        b.classList.add('bg-white', 'text-slate-700', 'border', 'border-slate-200');
+      });
+      document.getElementById('tab-' + tab).classList.remove('hidden');
+      const activeBtn = document.getElementById('tab-btn-' + tab);
+      activeBtn.classList.add('bg-navy', 'text-white');
+      activeBtn.classList.remove('bg-white', 'text-slate-700', 'border', 'border-slate-200');
+
+      if (tab === 'matched') renderMatchedLaws();
+      if (tab === 'draft') generateDraft();
+      if (tab === 'tracker') renderTracker();
+    }
+
+    function getSelectedViolenceTypes() {
+      return Array.from(document.querySelectorAll('input[name="vtype"]:checked')).map(cb => cb.value);
+    }
+
+    function renderMatchedLaws() {
+      const container = document.getElementById('matched-laws-container');
+      const selected = getSelectedViolenceTypes();
+      if (!selected.length) {
+        container.innerHTML = '<div class="col-span-2 p-6 text-center bg-slate-50 rounded-2xl text-sm text-slate-600">Please select at least one type of violence in Tab 1 to view matched laws.</div>';
+        return;
+      }
+      container.innerHTML = selected.map(key => {
+        const item = violenceLawData[key];
+        return `
+          <div class="bg-offwhite border border-slate-200 rounded-2xl p-5 shadow-sm">
+            <span class="inline-block text-[11px] font-bold uppercase tracking-wider bg-crimson-soft text-crimson px-2.5 py-0.5 rounded-full mb-2">${item.badge}</span>
+            <h4 class="font-bold text-navy text-base">${item.title}</h4>
+            <p class="text-xs text-slate-600 mt-1.5 leading-relaxed">${item.desc}</p>
+            <p class="text-xs font-semibold text-tealmed mt-3">Channel: ${item.portal}</p>
+          </div>
+        `;
+      }).join('') + `
+        <div class="bg-navy-soft border border-navy/15 rounded-2xl p-5 shadow-sm md:col-span-2">
+          <span class="inline-block text-[11px] font-bold uppercase tracking-wider bg-navy text-white px-2.5 py-0.5 rounded-full mb-2">Procedural Right</span>
+          <h4 class="font-bold text-navy text-base">BNSS, 2023 — Section 173 (Right to FIR &amp; Zero FIR)</h4>
+          <p class="text-xs text-slate-700 mt-1">You have the right to lodge a written complaint and request an FIR. If the local police station is unavailable or outside jurisdiction, you can register a <strong>Zero FIR</strong> at any police station in India.</p>
+        </div>
+      `;
+    }
+
+    function setDraftMode(mode) {
+      currentDraftMode = mode;
+      const hBtn = document.getElementById('draft-mode-hospital');
+      const pBtn = document.getElementById('draft-mode-police');
+      if (mode === 'hospital') {
+        hBtn.className = 'px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-navy text-white transition';
+        pBtn.className = 'px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 transition';
+      } else {
+        pBtn.className = 'px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-navy text-white transition';
+        hBtn.className = 'px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 transition';
+      }
+      generateDraft();
+    }
+
+    function generateDraft() {
+      const date = document.getElementById('inc-date').value || '[Date]';
+      const time = document.getElementById('inc-time').value || '[Time]';
+      const name = document.getElementById('inc-name').value || '[Your Name]';
+      const role = document.getElementById('inc-role').value || 'Healthcare Worker';
+      const hospital = document.getElementById('inc-hospital').value || '[Hospital / Clinic Name & Address]';
+      const dept = document.getElementById('inc-dept').value || '[Department / Ward]';
+      const events = document.getElementById('inc-events').value || '[Describe chronological sequence of events]';
+      const witnesses = document.getElementById('inc-witnesses').value || '[Names & Contact Details of Witnesses]';
+      const urgent = document.getElementById('inc-urgent').checked;
+      const cctv = document.getElementById('cctv-reminder').checked;
+
+      const abName = document.getElementById('ab-name').value || 'Unknown / To be identified';
+      const abApp = document.getElementById('ab-appearance').value || 'N/A';
+      const abContact = document.getElementById('ab-contact').value || 'N/A';
+      const abVehicle = document.getElementById('ab-vehicle').value || 'N/A';
+      const abWeapon = document.getElementById('ab-weapon').value || 'N/A';
+      const abRepeat = document.getElementById('ab-repeat').value || 'N/A';
+
+      const vtypes = getSelectedViolenceTypes().map(k => violenceLawData[k].badge).join(', ') || 'Workplace Violence';
+      const matchedSections = getSelectedViolenceTypes().map(k => '- ' + violenceLawData[k].title).join('\n');
+      const proofs = Array.from(document.querySelectorAll('.proof-check:checked')).map(c => c.value).join(', ') || 'To be attached / preserved';
+
+      let letter = '';
+      if (currentDraftMode === 'hospital') {
+        letter = `Date: ${new Date().toLocaleDateString('en-IN')}\n` +
+          `To,\nThe Head of Department / Medical Superintendent / Hospital Authority,\n${hospital}\n\n` +
+          `Subject: ${urgent ? '[URGENT] ' : ''}Formal Written Complaint Regarding ${vtypes} on ${date}\n\n` +
+          `Respected Sir/Madam,\n\n` +
+          `I, ${name} (${role}), posted in ${dept} at ${hospital}, wish to formally report an incident of violence/harassment that occurred on ${date} at approximately ${time}.\n\n` +
+          `1. SEQUENCE OF EVENTS:\n${events}\n\n` +
+          `2. WITNESSES PRESENT:\n${witnesses}\n\n` +
+          `3. CONFIDENTIAL DETAILS OF THE ACCUSED (For Authorised Review Only):\n` +
+          `   - Name / Relation to Patient: ${abName}\n` +
+          `   - Appearance / Identifying Marks: ${abApp}\n` +
+          `   - Phone / Social Media: ${abContact}\n` +
+          `   - Vehicle Number: ${abVehicle}\n` +
+          `   - Exact Words / Weapon Used: ${abWeapon}\n` +
+          `   - Earlier Incidents: ${abRepeat}\n\n` +
+          `4. PROOF PRESERVED / AVAILABLE:\n${proofs}\n\n` +
+          `5. REQUESTED ACTION:\n` +
+          (cctv ? `- Immediately preserve and secure all relevant CCTV footage covering ${dept} and nearby entry/exit points from ${date} around ${time}.\n` : '') +
+          `- Initiate an institutional inquiry and provide necessary security and legal support.\n` +
+          `- Issue a signed acknowledgement copy of this written complaint.\n\n` +
+          `Sincerely,\n${name}\n${role}, ${dept}`;
+      } else {
+        letter = `Date: ${new Date().toLocaleDateString('en-IN')}\n` +
+          `To,\nThe Officer-in-Charge / Station House Officer,\n[Local Police Station Name & City]\n\n` +
+          `Subject: ${urgent ? '[URGENT] ' : ''}Written Police Complaint & Request to Register FIR / Zero FIR (BNSS Sec 173)\n\n` +
+          `Respected Sir/Madam,\n\n` +
+          `I, ${name}, working as a ${role} at ${hospital} (${dept}), submit this written complaint regarding an incident of ${vtypes} on ${date} at approximately ${time}.\n\n` +
+          `1. FACTS OF THE INCIDENT (IN ORDER):\n${events}\n\n` +
+          `2. WITNESSES:\n${witnesses}\n\n` +
+          `3. DETAILS OF THE ACCUSED:\n` +
+          `   - Name / Age / Relation: ${abName}\n` +
+          `   - Appearance / Marks: ${abApp}\n` +
+          `   - Contact / Social Media: ${abContact}\n` +
+          `   - Vehicle Number: ${abVehicle}\n` +
+          `   - Threats / Weapon: ${abWeapon}\n` +
+          `   - Repeat Behaviour: ${abRepeat}\n\n` +
+          `4. APPLICABLE LEGAL PROVISIONS (For Reference):\n${matchedSections}\n- BNSS, 2023 Section 173 (Right to FIR / Zero FIR)\n\n` +
+          `5. EVIDENCE AVAILABLE:\n${proofs}\n\n` +
+          `6. PRAYER:\n` +
+          `I request you to kindly register an FIR (or Zero FIR under Section 173 BNSS) under the appropriate sections of law, take necessary action` +
+          (cctv ? `, instruct the hospital authority to preserve CCTV footage immediately,` : ``) +
+          ` and provide me a free copy of the registered FIR.\n\n` +
+          `Yours faithfully,\n${name}\n${role}, ${hospital}\nContact: [Your Phone Number]`;
+      }
+      document.getElementById('draft-output').value = letter;
+    }
+
+    // Copy to clipboard using execCommand
+    function copyDraft() {
+      const textarea = document.getElementById('draft-output');
+      textarea.select();
+      textarea.setSelectionRange(0, 99999);
+      try {
+        document.execCommand('copy');
+        showToast('Complaint draft copied to clipboard!');
+      } catch (err) {
+        showToast('Please select the text and press Ctrl+C to copy.');
+      }
+    }
+
+    // Local Case Tracker using localStorage
+    const STORAGE_KEY = 'safemed_cases_2026';
+    function getCases() {
+      try {
+        return JSON.parse(localStorage.getItem(STORAGE_KEY) || '[]');
+      } catch {
+        return [];
+      }
+    }
+    function saveCases(cases) {
+      localStorage.setItem(STORAGE_KEY, JSON.stringify(cases));
+      document.getElementById('tracker-count').textContent = cases.length;
+    }
+    function saveCaseToTracker() {
+      const date = document.getElementById('inc-date').value || new Date().toISOString().split('T')[0];
+      const hospital = document.getElementById('inc-hospital').value || 'Unspecified Facility';
+      const vtypes = getSelectedViolenceTypes().map(k => violenceLawData[k].badge);
+      const urgent = document.getElementById('inc-urgent').checked;
+      const cases = getCases();
+      cases.unshift({
+        id: Date.now(),
+        date,
+        hospital,
+        types: vtypes.length ? vtypes : ['General Incident'],
+        urgent,
+        status: 'Drafted',
+        note: ''
+      });
+      saveCases(cases);
+      showToast('Incident saved locally to your Case Tracker!');
+      switchTab('tracker');
+    }
+    function updateCaseStatus(id, status) {
+      const cases = getCases().map(c => c.id === id ? { ...c, status } : c);
+      saveCases(cases);
+      showToast('Case status updated to ' + status);
+    }
+    function deleteCase(id) {
+      const cases = getCases().filter(c => c.id !== id);
+      saveCases(cases);
+      renderTracker();
+      showToast('Entry removed from local tracker.');
+    }
+    function renderTracker() {
+      const cases = getCases();
+      const list = document.getElementById('tracker-list');
+      document.getElementById('tracker-count').textContent = cases.length;
+      if (!cases.length) {
+        list.innerHTML = `<div class="p-8 text-center bg-slate-50 border border-dashed border-slate-300 rounded-2xl text-sm text-slate-500">No saved cases yet. Record an incident in Tab 1 and click <strong>"Save to Local Case Tracker"</strong>.</div>`;
+        return;
+      }
+      const statuses = ['Drafted', 'Submitted to HOD', 'Medical Exam Done', 'FIR / Zero FIR Filed', 'Escalated'];
+      list.innerHTML = cases.map(c => `
+        <div class="bg-offwhite border border-slate-200 rounded-2xl p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+          <div>
+            <div class="flex flex-wrap items-center gap-2 mb-1">
+              <span class="text-xs font-bold text-navy">${c.date}</span>
+              ${c.urgent ? '<span class="text-[10px] font-bold uppercase px-2 py-0.5 rounded-full bg-crimson text-white">High Priority</span>' : ''}
+              <span class="text-[10px] font-semibold px-2 py-0.5 rounded-full bg-navy-soft text-navy">${c.types.join(', ')}</span>
+            </div>
+            <p class="text-sm font-bold text-slate-800">${c.hospital}</p>
+          </div>
+          <div class="flex items-center gap-2">
+            <select onchange="updateCaseStatus(${c.id}, this.value)" class="rounded-xl border border-slate-300 bg-white px-3 py-1.5 text-xs font-semibold text-navy outline-none">
+              ${statuses.map(s => `<option value="${s}" ${c.status === s ? 'selected' : ''}>${s}</option>`).join('')}
+            </select>
+            <button onclick="deleteCase(${c.id})" class="p-2 rounded-xl text-slate-400 hover:text-crimson hover:bg-crimson-soft transition" title="Delete entry">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 7l-.867 12.142A2 2 0 0116.138 21H7.862a2 2 0 01-1.995-1.858L5 7m5 4v6m4-6v6m1-10V4a1 1 0 00-1-1h-4a1 1 0 00-1 1v3M4 7h16"/></svg>
+            </button>
+          </div>
+        </div>
+      `).join('');
+    }
+    // Initialize tracker count on load
+    document.getElementById('tracker-count').textContent = getCases().length;
+
+    // 6-Step Complaint Guide Progress Bar
+    const stepChecks = document.querySelectorAll('.step-check');
+    function updateStepsProgress() {
+      const done = Array.from(stepChecks).filter(c => c.checked).length;
+      const pct = Math.round((done / stepChecks.length) * 100);
+      document.getElementById('steps-progress-text').textContent = `${done} / ${stepChecks.length} Completed`;
+      document.getElementById('steps-progress-bar').style.width = pct + '%';
+    }
+    stepChecks.forEach(c => c.addEventListener('change', updateStepsProgress));
+  </script>
+</body>
+</html>
